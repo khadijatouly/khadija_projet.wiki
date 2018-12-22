@@ -1,0 +1,3 @@
+Welcome to the khadija_projet wiki!
+Notre projet consiste à développer une application de gestion de pharmacies en garde.
+Comme nous le savons tous,il y'a beaucoup de pharmacies dans notre pays mais ce ne sont pas toutes les pharmacies qui ouvrent tous les jours.Pendant les jours féries seulement certaines d'entre elles sont ouvertes.De ce fait fait lorsqu'une personne tombe malade,elle est obligée d'aller vers les pharmacies pour voir laquelle est de garde.Pour remédier à cela on a décider de mettre en place une application qui va gérer ces pharmacies 
